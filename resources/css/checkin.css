@@ -1,0 +1,82 @@
+@import 'leaflet/dist/leaflet.css';
+
+/* Classes utilitaires du package : rendues autonomes (CSS pur) pour ne pas
+   dépendre de la compilation Tailwind de l'application consommatrice. */
+
+.gc-space-y-2 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.5rem;
+}
+
+.gc-space-y-4 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1rem;
+}
+
+.gc-space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1.5rem;
+}
+
+.gc-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    .gc-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.gc-flex {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.gc-flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+.gc-flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.gc-flex-end {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+.gc-map {
+    width: 100%;
+    height: 16rem;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.gc-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.125rem 0.5rem;
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+}
+
+.gc-badge-active {
+    background-color: rgb(220 252 231);
+    color: rgb(22 101 52);
+}
+
+.gc-badge-inactive {
+    background-color: rgb(228 228 231);
+    color: rgb(63 63 70);
+}

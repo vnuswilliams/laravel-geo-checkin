@@ -1,0 +1,55 @@
+{
+    "name": "vnuswilliams/laravel-geo-checkin",
+    "description": "Pointage de presence par geolocalisation (check-in / check-out) pour Laravel, partage entre une application RH/admin et un portail employe.",
+    "keywords": [
+        "laravel",
+        "geolocation",
+        "gps",
+        "checkin",
+        "check-in",
+        "attendance",
+        "pointage",
+        "presence"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Vnus Williams",
+            "homepage": "https://github.com/vnuswilliams/laravel-geo-checkin.git"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "livewire/flux": "^2.13.1",
+        "livewire/livewire": "^4.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.20",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "VnusWilliams\\GeoCheckin\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "VnusWilliams\\GeoCheckin\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VnusWilliams\\GeoCheckin\\GeoCheckinServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
