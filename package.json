@@ -1,0 +1,14 @@
+{
+    "name": "vnuswilliams/geo-checkin-assets",
+    "private": true,
+    "type": "module",
+    "description": "Assemble les dépendances JavaScript locales (Leaflet) du package laravel-geo-checkin, sans import distant.",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite build --watch"
+    },
+    "devDependencies": {
+        "leaflet": "^1.9.4",
+        "vite": "^8.0.0"
+    }
+}
